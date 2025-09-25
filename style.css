@@ -1,0 +1,146 @@
+/* General styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Glassmorphism container */
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 30px;
+  width: 90%;
+  max-width: 420px;
+  color: #fff;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+/* Input and add button */
+.task-input {
+  display: flex;
+  gap: 10px;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.task-input button {
+  background: #00c6ff;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: white;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.task-input button:hover {
+  background: #009acd;
+  transform: scale(1.1);
+}
+
+/* Task list */
+.task-list {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.task-list li {
+  background: rgba(255,255,255,0.1);
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.task-list li:hover {
+  transform: translateX(5px);
+}
+
+.task-list li.completed {
+  text-decoration: line-through;
+  opacity: 0.7;
+  background: rgba(0,255,100,0.15);
+}
+
+/* Buttons inside tasks */
+.task-buttons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-size: 1.2rem;
+  margin-left: 8px;
+  transition: 0.3s;
+}
+
+.task-buttons button:hover {
+  transform: scale(1.2);
+}
+
+/* Circular progress */
+.progress-container {
+  margin-top: 25px;
+}
+
+.progress-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 0 auto;
+  background: conic-gradient(#00ff99 0%, #00ff99 0%, #555 0%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle-inner {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#progressPercent {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #00ffcc;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+
+
